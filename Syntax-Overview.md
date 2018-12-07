@@ -1,6 +1,6 @@
-The page introduces the basic syntax of the wolfram language and explains the structure of the syntax files. [*src/syntaxes/simplest.yaml*](../src/syntaxes/simplest.yaml) is a direct implementation of this page.
+The page introduces the basic syntax of the wolfram language and explains the structure of the syntax files. [*src/syntaxes/simplest.yaml*](https://github.com/Shigma/vscode-wl/blob/master/src/syntaxes/simplest.yaml) is a direct implementation of this page.
 
-Note: the syntax definition uses some [YAML tags](https://yaml.org/spec/1.2/spec.html#id2761292) which can be found in [*build/types*](../build/types).
+Note: the syntax definition uses some [YAML tags](https://yaml.org/spec/1.2/spec.html#id2761292) which can be found in [*build/types*](https://github.com/Shigma/vscode-wl/blob/master/build/types).
 
 ## Glossary
 
